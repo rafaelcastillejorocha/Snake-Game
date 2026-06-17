@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Snake Game - Landing Page</title>
+
+    <!-- FAVICON 🐍 -->
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐍</text></svg>">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Press+Start+2P&display=swap"
+        rel="stylesheet">
+
+    <!-- ICONS -->
+    <script src="https://kit.fontawesome.com/a2d9d5a64f.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">
+            🐍 Snake Game
+        </div>
+
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="#hero">Início</a></li>
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#features">Recursos</a></li>
+                <li><a href="#gallery">Galeria</a></li>
+                <li><a href="#cta">Jogar</a></li>
+            </ul>
+        </nav>
+
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+    </header>
+
+    <!-- HERO -->
+    <section id="hero" class="hero">
+
+        <div class="hero-content reveal">
+
+            <h1>Reviva o Clássico Snake Game</h1>
+
+            <p>
+                Controle a cobra, acumule pontos e desafie seus reflexos em uma experiência arcade moderna.
+            </p>
+
+            <a href="https://rafaelcastillejorocha.github.io/Jogo-cobrinha/"
+               target="_blank"
+               class="btn-primary">
+                Jogar Agora
+            </a>
+
+        </div>
+
+        <div class="hero-image reveal">
+
+            <!-- IMAGEM CORRIGIDA (ONLINE, SEM ERRO) -->
+            <img src="https://images.unsplash.com/photo-1551103782-8ab07afd45c1?w=1200"
+                 alt="Snake Game Hero">
+
+        </div>
+
+    </section>
+
+    <!-- SOBRE -->
+    <section id="about" class="about">
+
+        <div class="container reveal">
+
+            <h2>Sobre o Jogo</h2>
+
+            <p>
+                O Snake Game surgiu na década de 1970 e se tornou mundialmente conhecido nos celulares Nokia.
+            </p>
+
+            <p>
+                O objetivo é controlar uma cobra que cresce ao comer itens pelo mapa.
+            </p>
+
+            <p>
+                Quanto maior a cobra, maior a dificuldade.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- RECURSOS -->
+    <section id="features" class="features">
+
+        <h2 class="reveal">Recursos</h2>
+
+        <div class="cards">
+
+            <div class="card reveal">
+                <i class="fas fa-gamepad"></i>
+                <h3>Controle Simples</h3>
+                <p>Movimento intuitivo e responsivo.</p>
+            </div>
+
+            <div class="card reveal">
+                <i class="fas fa-trophy"></i>
+                <h3>Pontuação</h3>
+                <div class="score-counter">
+                    <span id="score">0</span>
+                </div>
+                <p>Acumule pontos e bata recordes.</p>
+            </div>
+
+            <div class="card reveal">
+                <i class="fas fa-chart-line"></i>
+                <h3>Dificuldade Progressiva</h3>
+                <p>O jogo fica mais rápido conforme você avança.</p>
+            </div>
+
+            <div class="card reveal">
+                <i class="fas fa-ghost"></i>
+                <h3>Estilo Retrô</h3>
+                <p>Visual inspirado em arcades clássicos.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- GALERIA -->
+    <section id="gallery" class="gallery">
+
+        <h2 class="reveal">Galeria</h2>
+
+        <div class="gallery-grid">
+
+            <!-- IMAGEM 1 CORRIGIDA -->
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1000"
+                 class="gallery-item reveal"
+                 alt="Gameplay">
+
+            <!-- IMAGEM 2 CORRIGIDA -->
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=1000"
+                 class="gallery-item reveal"
+                 alt="Arte Conceitual">
+
+        </div>
+
+    </section>
+
+    <!-- CTA -->
+    <section id="cta" class="cta">
+
+        <div class="reveal">
+
+            <h2>Você consegue bater o recorde?</h2>
+
+            <p>Entre agora e descubra até onde sua cobra pode chegar.</p>
+
+            <a href="https://rafaelcastillejorocha.github.io/Jogo-cobrinha/"
+               target="_blank"
+               class="btn-primary">
+                Começar a Jogar
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>Desenvolvido por Rafael Castillejo Rocha</p>
+
+        <p>
+            GitHub:
+            <a href="https://github.com/rafaelcastillejorocha" target="_blank">
+                github.com/rafaelcastillejorocha
+            </a>
+        </p>
+
+        <p>Junho de 2026</p>
+
+    </footer>
+
+    <!-- MODAL -->
+    <div id="imageModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modalImg">
+    </div>
+
+    <!-- BOTÃO TOPO -->
+    <button id="backToTop">↑</button>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
