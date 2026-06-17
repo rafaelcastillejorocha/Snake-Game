@@ -45,7 +45,7 @@ snake-landing-page/
 🎮 Link do Jogo
 
 👉 Acesse o jogo aqui:
-🔗 https://rafaelcastillejorocha.github.io/Jogo-cobrinha/
+🔗 https://rafaelcastillejorocha.github.io/Snake-Game/
 
 👨‍💻 Desenvolvedor
 
